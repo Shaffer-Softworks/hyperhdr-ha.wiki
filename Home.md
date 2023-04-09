@@ -18,7 +18,7 @@ The best settings for an individual's HyperHDR setup are subjective and will var
   - click `Save settings`
 
 
-## Debug
+## Debug Logging
 
 Add missing pieces to the [logger](https://www.home-assistant.io/components/logger/) section of your `configuration.yaml`:
 
