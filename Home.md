@@ -32,7 +32,7 @@ HyperHDR is an open source bias lighting implementation which runs on many platf
 
 ### Using HACS
 
-1. Add <https://github.com/mjoshd/hyperhdr-ha> to your [HACS](https://hacs.xyz/) custom repositories.
+1. Add <https://github.com/Shaffer-Softworks/hyperhdr-ha> to your [HACS](https://hacs.xyz/) custom repositories.
 2. Choose `Integration` from the category selection.
 3. Click install.
 4. Return to the Integrations page within HACS then click the `+ Explore & download repositories` button.
